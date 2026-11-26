@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Anjni, portfolio, designer, candles, jewellery, photography, Mumbai">
+    <meta name="description" content="Anjni - a designer in the making. Communication design portfolio, Mumbai.">
+    <title>Anjni | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 112px;
+        }
+        body {
+            background-color: #f8edeb;
+            color: #332629;
+            font-family: 'IBM Plex Sans', sans-serif;
+            padding-top: 112px;
+        }
+        img {
+            display: block;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* NAVIGATION BAR - always visible */
+        #navbar {
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 112px;
+            background-color: #773f46;
+            z-index: 100;
+        }
+        #avatar {
+            float: left;
+            width: 80px;
+            height: 80px;
+            margin-left: 64px;
+            margin-top: 16px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+        }
+        #links {
+            float: right;
+            margin-right: 98px;
+        }
+        #links a {
+            float: left;
+            margin-left: 67px;
+            margin-top: 10px;
+            line-height: 112px;
+            color: white;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 27px;
+            text-transform: uppercase;
+        }
+        #links a:hover {
+            opacity: 0.7;
+        }
+
+        /* PAGE CONTENT (centred) */
+        #page {
+            width: 1440px;
+            margin: 0px auto;
+        }
+
+        /* HERO */
+        #hero {
+            position: relative;
+            width: 1293px;
+            height: 435px;
+            margin-left: 68px;
+            margin-top: 18px;
+            border: 15px solid #773f46;
+            color: #773f46;
+            padding-left: 89px;
+        }
+        #hero h1 {
+            font-size: 106px;
+            line-height: 110px;
+            font-weight: 700;
+            margin-top: 36px;
+        }
+        #hero h2 {
+            font-size: 48px;
+            line-height: 52px;
+            font-weight: 700;
+            margin-top: 2px;
+        }
+        #hero p {
+            font-size: 23px;
+            line-height: 40px;
+            font-weight: 700;
+            margin-top: 0px;
+        }
+        #hero h2 + p {
+            margin-top: 8px;
+        }
+        #girl {
+            position: absolute;
+            left: 868px;
+            top: 21px;
+            width: 316px;
+            transform: scaleX(-1);
+        }
+
+        /* THREE CARDS */
+        #cards {
+            overflow: hidden;
+            margin-top: 54px;
+            padding-left: 111px;
+        }
+        .item {
+            float: left;
+            width: 312px;
+            margin-right: 108px;
+        }
+        #item3 {
+            margin-left: 2px;
+        }
+        .card {
+            width: 312px;
+            height: 420px;
+            border-radius: 24px;
+            background: radial-gradient(circle at center, #c59699 0%, #834f55 70%);
+            overflow: hidden;
+        }
+        .card img {
+            margin: 0px auto;
+        }
+        #candleicon { margin-top: 135px; }
+        #jewelleryicon { margin-top: 99px; }
+        #cameraicon { margin-top: 97px; }
+        .item p {
+            text-align: center;
+            margin-top: 28px;
+            line-height: 30px;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 24px;
+            text-transform: uppercase;
+        }
+
+        /* HEADINGS */
+        h2.big {
+            font-size: 74px;
+            line-height: 74px;
+            font-weight: 700;
+            color: #773f46;
+        }
+
+        /* ABOUT */
+        #about {
+            overflow: hidden;
+            padding-left: 109px;
+            margin-top: 61px;
+        }
+        #about h2 {
+            margin-left: -1px;
+            margin-bottom: 62px;
+        }
+        #aboutpic {
+            float: left;
+            width: 474px;
+            height: 630px;
+        }
+        #abouttext {
+            float: left;
+            width: 680px;
+            margin-left: 64px;
+            padding-top: 18px;
+            font-size: 20px;
+            line-height: 44px;
+            text-align: justify;
+        }
+        #morebtn {
+            display: block;
+            width: 331px;
+            height: 91px;
+            margin-top: 41px;
+            border-radius: 20px;
+            line-height: 91px;
+            padding-left: 22px;
+            color: white;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 24px;
+            text-transform: uppercase;
+            text-align: left;
+            background: radial-gradient(circle at center, #a57378 0%, #865459 80%);
+        }
+        #morebtn span {
+            margin-left: 14px;
+            font-size: 34px;
+        }
+
+        /* PROJECTS */
+        #projects {
+            margin-top: 113px;
+            padding-left: 108px;
+        }
+        #projectrow {
+            overflow: hidden;
+            margin-top: 29px;
+            padding-left: 118px;
+        }
+        .proj {
+            float: left;
+            width: 280px;
+        }
+        #proj2 { margin-left: -2px; }
+        #proj3 { margin-left: 19px; }
+        .proj img {
+            margin: 0px auto;
+        }
+        .proj p {
+            width: 240px;
+            margin: 0px auto;
+            margin-top: 12px;
+            text-align: center;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 24px;
+            line-height: 29px;
+            text-transform: uppercase;
+        }
+
+        /* CONTACT */
+        #contact {
+            padding-left: 108px;
+            margin-top: 48px;
+            padding-bottom: 39px;
+        }
+        #contactinfo {
+            margin-left: 11px;
+            margin-top: 17px;
+            font-family: 'Josefin Sans', sans-serif;
+            font-weight: 600;
+            font-size: 19px;
+            line-height: 28px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav id="navbar">
+        <a href="index.html"><img id="avatar" src="images/about-me-pic.png" alt="Anjni"></a>
+        <div id="links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contacts</a>
+        </div>
+    </nav>
+
+    <div id="page">
+
+        <!-- HERO -->
+        <header id="hero">
+            <h1>HEY, I’M ANJNI</h1>
+            <h2>A DESIGNER IN THE MAKING.</h2>
+            <p>COMMUNICATION DESIGN<br>MUMBAI.</p>
+            <img id="girl" src="images/hero.png" alt="Illustration of Anjni drawing">
+        </header>
+
+        <!-- THREE CARDS -->
+        <div id="cards">
+            <div class="item">
+                <a href="candles.html">
+                    <div class="card"><img id="candleicon" src="images/candle-making-icon.png" alt="Candle icon"></div>
+                    <p>Candles</p>
+                </a>
+            </div>
+            <div class="item">
+                <a href="jewellery.html">
+                    <div class="card"><img id="jewelleryicon" src="images/jewellery-icon.png" alt="Jewellery icon"></div>
+                    <p>Jewellery</p>
+                </a>
+            </div>
+            <div class="item" id="item3">
+                <a href="photography.html">
+                    <div class="card"><img id="cameraicon" src="images/photography-icon.png" alt="Camera icon"></div>
+                    <p>Photography</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div id="about">
+            <h2 class="big">A LITTLE ABOUT ME</h2>
+            <img id="aboutpic" src="images/about-me-pic.png" alt="Anjni">
+            <div id="abouttext">
+                Hi! I'm Anjni, a curious and creative person who enjoys exploring ideas and turning them into something tangible.<br>
+                I'm drawn to experimenting, trying unfamiliar things and approaching everyday things from different perspectives. I enjoy the process of taking an idea, exploring its possibilities and figuring out how to bring it to life.<br>
+                I don't like limiting myself to one way of creating. I'm always open to learning, exploring different approaches and finding new ways to express an idea. I believe some of the best inspiration comes from being curious, observing the world around me and being willing to try something different.
+                <a id="morebtn" href="more-about-me.html">More about me <span>&rarr;</span></a>
+            </div>
+        </div>
+
+        <!-- PROJECTS -->
+        <div id="projects">
+            <h2 class="big">PROJECTS</h2>
+        </div>
+        <div id="projectrow">
+            <a href="project-1.html"><div class="proj" id="proj1"><img src="images/project-envelope.png" alt="Envelope"><p>Letterform Development</p></div></a>
+            <a href="project-2.html"><div class="proj" id="proj2"><img src="images/project-envelope.png" alt="Envelope"><p>Bakery Visual Identity</p></div></a>
+            <a href="project-3.html"><div class="proj" id="proj3"><img src="images/project-envelope.png" alt="Envelope"><p>Crochet Business Website</p></div></a>
+            <a href="project-4.html"><div class="proj" id="proj4"><img src="images/project-envelope.png" alt="Envelope"><p>MetroMate App Prototype</p></div></a>
+        </div>
+
+        <!-- CONTACT -->
+        <div id="contact">
+            <h2 class="big">CONTACT</h2>
+            <div id="contactinfo">
+                serene_selects<br>
+                anjnipatel2707@gmail.com<br>
+                Ahmedabad | Mumbai
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

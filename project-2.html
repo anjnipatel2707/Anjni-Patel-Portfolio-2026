@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Anjni, portfolio, designer, candles, jewellery, photography, Mumbai">
+    <meta name="description" content="Anjni - a designer in the making. Communication design portfolio, Mumbai.">
+    <title>Bakery Visual Identity | Anjni</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 112px;
+        }
+        body {
+            background-color: #f8edeb;
+            color: #332629;
+            font-family: 'IBM Plex Sans', sans-serif;
+            padding-top: 112px;
+        }
+        img {
+            display: block;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* NAVIGATION BAR - always visible */
+        #navbar {
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 112px;
+            background-color: #773f46;
+            z-index: 100;
+        }
+        #avatar {
+            float: left;
+            width: 80px;
+            height: 80px;
+            margin-left: 64px;
+            margin-top: 16px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+        }
+        #links {
+            float: right;
+            margin-right: 98px;
+        }
+        #links a {
+            float: left;
+            margin-left: 67px;
+            margin-top: 10px;
+            line-height: 112px;
+            color: white;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 27px;
+            text-transform: uppercase;
+        }
+        #links a:hover {
+            opacity: 0.7;
+        }
+
+        /* PAGE CONTENT (centred) */
+        #page {
+            width: 1440px;
+            margin: 0px auto;
+        }
+
+        /* BIG TITLE */
+        h1 {
+            font-size: 97px;
+            line-height: 100px;
+            font-weight: 700;
+            color: #773f46;
+            white-space: nowrap;
+            padding-left: 47px;
+            margin-top: 53px;
+        }
+        #line {
+            width: 1315px;
+            height: 3px;
+            background-color: #773f46;
+            margin-left: 60px;
+            margin-top: 0px;
+        }
+        .row {
+            overflow: hidden;
+        }
+
+        #line { display: none; }
+        h2 {
+            font-size: 32px;
+            line-height: 40px;
+            font-weight: 700;
+        }
+        #menutitle {
+            margin-left: 76px;
+            margin-top: 19px;
+        }
+        #menus {
+            overflow: hidden;
+            margin-left: 50px;
+            margin-top: 25px;
+        }
+        #menus img {
+            float: left;
+            margin-right: 17px;
+        }
+        #m2 { margin-right: 15px !important; }
+        #m3 { margin-right: 20px !important; }
+        #logo {
+            float: left;
+            width: 360px;
+            margin-left: 54px;
+            margin-top: 75px;
+            padding-bottom: 106px;
+        }
+        #logo h2 { margin-left: 23px; margin-bottom: 17px; }
+        #mockup {
+            float: left;
+            width: 323px;
+            margin-left: 42px;
+            margin-top: 75px;
+        }
+        #mockup h2 { margin-left: -2px; margin-bottom: 17px; }
+        #desc {
+            float: left;
+            width: 540px;
+            margin-left: 61px;
+            margin-top: 132px;
+            font-size: 20px;
+            line-height: 38px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav id="navbar">
+        <a href="index.html"><img id="avatar" src="images/about-me-pic.png" alt="Anjni"></a>
+        <div id="links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contacts</a>
+        </div>
+    </nav>
+
+    <div id="page">
+
+        <h1>BAKERY VISUAL IDENTITY</h1>
+
+        <h2 id="menutitle">MENU</h2>
+        <div id="menus">
+            <img src="images/project-2-1.png" alt="Menu cover">
+            <img id="m2" src="images/project-2-2.png" alt="Menu page 1">
+            <img id="m3" src="images/project-2-3.png" alt="Menu page 2">
+            <img src="images/project-2-4.png" alt="Menu back page">
+        </div>
+
+        <div id="logo">
+            <h2>LOGO</h2>
+            <img src="images/project-2-5.png" alt="Crumbelle Bakery logo">
+        </div>
+        <div id="mockup">
+            <h2>MOCKUP</h2>
+            <img src="images/project-2-6.png" alt="Bakery mockups">
+        </div>
+        <p id="desc">
+            A visual identity project for Crumbelle Bakery, an artisanal bakery built around slow fermentation and handmade bakes. The identity brings together a wheat and bread logo, a warm brown and cream palette and serif typography to create a cosy, handcrafted feel. It was applied across the menu, signage, aprons, takeaway bags and coffee cups to keep the brand consistent at every customer touchpoint.
+        </p>
+    </div>
+
+</body>
+</html>

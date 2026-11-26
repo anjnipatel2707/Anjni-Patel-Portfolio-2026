@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Anjni, portfolio, designer, candles, jewellery, photography, Mumbai">
+    <meta name="description" content="Anjni - a designer in the making. Communication design portfolio, Mumbai.">
+    <title>Candles | Anjni</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 112px;
+        }
+        body {
+            background-color: #f8edeb;
+            color: #332629;
+            font-family: 'IBM Plex Sans', sans-serif;
+            padding-top: 112px;
+        }
+        img {
+            display: block;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* NAVIGATION BAR - always visible */
+        #navbar {
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 112px;
+            background-color: #773f46;
+            z-index: 100;
+        }
+        #avatar {
+            float: left;
+            width: 80px;
+            height: 80px;
+            margin-left: 64px;
+            margin-top: 16px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+        }
+        #links {
+            float: right;
+            margin-right: 98px;
+        }
+        #links a {
+            float: left;
+            margin-left: 67px;
+            margin-top: 10px;
+            line-height: 112px;
+            color: white;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 27px;
+            text-transform: uppercase;
+        }
+        #links a:hover {
+            opacity: 0.7;
+        }
+
+        /* PAGE CONTENT (centred) */
+        #page {
+            width: 1440px;
+            margin: 0px auto;
+        }
+
+        /* BIG TITLE */
+        h1 {
+            font-size: 97px;
+            line-height: 100px;
+            font-weight: 700;
+            color: #773f46;
+            white-space: nowrap;
+            padding-left: 50px;
+            margin-top: 48px;
+        }
+        #line {
+            width: 1315px;
+            height: 3px;
+            background-color: #773f46;
+            margin-left: 60px;
+            margin-top: 14px;
+        }
+        .row {
+            overflow: hidden;
+        }
+
+        #gallery {
+            padding-left: 50px;
+            margin-top: 59px;
+            padding-bottom: 72px;
+        }
+        #gallery img {
+            float: left;
+            margin-right: 20px;
+        }
+        #gallery .second {
+            margin-top: 39px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav id="navbar">
+        <a href="index.html"><img id="avatar" src="images/about-me-pic.png" alt="Anjni"></a>
+        <div id="links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contacts</a>
+        </div>
+    </nav>
+
+    <div id="page">
+
+        <h1>CANDLES</h1>
+        <div id="line"></div>
+
+        <div id="gallery">
+            <div class="row">
+                <img src="images/candle-1.png" alt="Daisy candles">
+                <img src="images/candle-2.png" alt="Bubble candles">
+                <img src="images/candle-3.png" alt="Pink taper candles">
+                <img src="images/candle-4.png" alt="Shell candles">
+            </div>
+            <div class="row second">
+                <img src="images/candle-5.png" alt="Heart candles">
+                <img src="images/candle-6.png" alt="Iced coffee candles">
+                <img src="images/candle-7.png" alt="Sunflower candles">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

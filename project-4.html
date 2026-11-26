@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Anjni, portfolio, designer, candles, jewellery, photography, Mumbai">
+    <meta name="description" content="Anjni - a designer in the making. Communication design portfolio, Mumbai.">
+    <title>MetroMate App Prototype | Anjni</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 112px;
+        }
+        body {
+            background-color: #f8edeb;
+            color: #332629;
+            font-family: 'IBM Plex Sans', sans-serif;
+            padding-top: 112px;
+        }
+        img {
+            display: block;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* NAVIGATION BAR - always visible */
+        #navbar {
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 112px;
+            background-color: #773f46;
+            z-index: 100;
+        }
+        #avatar {
+            float: left;
+            width: 80px;
+            height: 80px;
+            margin-left: 64px;
+            margin-top: 16px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+        }
+        #links {
+            float: right;
+            margin-right: 98px;
+        }
+        #links a {
+            float: left;
+            margin-left: 67px;
+            margin-top: 10px;
+            line-height: 112px;
+            color: white;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 27px;
+            text-transform: uppercase;
+        }
+        #links a:hover {
+            opacity: 0.7;
+        }
+
+        /* PAGE CONTENT (centred) */
+        #page {
+            width: 1440px;
+            margin: 0px auto;
+        }
+
+        /* BIG TITLE */
+        h1 {
+            font-size: 97px;
+            line-height: 100px;
+            font-weight: 700;
+            color: #773f46;
+            white-space: nowrap;
+            padding-left: 66px;
+            margin-top: 61px;
+        }
+        #line {
+            width: 1315px;
+            height: 3px;
+            background-color: #773f46;
+            margin-left: 60px;
+            margin-top: 0px;
+        }
+        .row {
+            overflow: hidden;
+        }
+
+        #line { display: none; }
+        #screens {
+            overflow: hidden;
+            padding-left: 63px;
+            margin-top: 79px;
+        }
+        #screens img {
+            float: left;
+        }
+        #s1 { margin-right: 47px; }
+        #s2 { margin-right: 42px; }
+        #s3 { margin-right: 41px; }
+        #s4 { margin-right: 46px; }
+        #s5 { margin-right: 43px; }
+        #desc {
+            width: 800px;
+            margin-left: 330px;
+            margin-top: 50px;
+            padding-bottom: 47px;
+            font-size: 20px;
+            line-height: 38px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav id="navbar">
+        <a href="index.html"><img id="avatar" src="images/about-me-pic.png" alt="Anjni"></a>
+        <div id="links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contacts</a>
+        </div>
+    </nav>
+
+    <div id="page">
+
+        <h1>METROMATE APP PROTOTYPE</h1>
+
+        <div id="screens">
+            <img id="s1" src="images/project-4-1.png" alt="Plan screen">
+            <img id="s2" src="images/project-4-2.png" alt="Book screen">
+            <img id="s3" src="images/project-4-3.png" alt="My tickets screen">
+            <img id="s4" src="images/project-4-4.png" alt="Digital ticket screen">
+            <img id="s5" src="images/project-4-5.png" alt="Account screen">
+            <img src="images/project-4-6.png" alt="Login screen">
+        </div>
+
+        <p id="desc">
+            MetroMate is a public transport companion app prototype developed with metro commuters at its core. It aims to simplify the commuting experience by bringing journey planning, metro ticketing and travel management into one platform. While primarily focused on metro travel, the app also explores connecting transport options to help users plan their journeys more conveniently. With features such as route exploration, digital tickets, travel history and account support, the project focuses on creating a more seamless and accessible experience for everyday commuters.
+        </p>
+    </div>
+
+</body>
+</html>

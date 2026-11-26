@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Anjni, portfolio, designer, candles, jewellery, photography, Mumbai">
+    <meta name="description" content="Anjni - a designer in the making. Communication design portfolio, Mumbai.">
+    <title>More About Me | Anjni</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 112px;
+        }
+        body {
+            background-color: #f8edeb;
+            color: #332629;
+            font-family: 'IBM Plex Sans', sans-serif;
+            padding-top: 112px;
+        }
+        img {
+            display: block;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* NAVIGATION BAR - always visible */
+        #navbar {
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 112px;
+            background-color: #773f46;
+            z-index: 100;
+        }
+        #avatar {
+            float: left;
+            width: 80px;
+            height: 80px;
+            margin-left: 64px;
+            margin-top: 16px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+        }
+        #links {
+            float: right;
+            margin-right: 98px;
+        }
+        #links a {
+            float: left;
+            margin-left: 67px;
+            margin-top: 10px;
+            line-height: 112px;
+            color: white;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 27px;
+            text-transform: uppercase;
+        }
+        #links a:hover {
+            opacity: 0.7;
+        }
+
+        /* PAGE CONTENT (centred) */
+        #page {
+            width: 1440px;
+            margin: 0px auto;
+        }
+
+        #wrap {
+            overflow: hidden;
+            padding-top: 46px;
+            padding-left: 53px;
+            padding-bottom: 64px;
+        }
+        .col {
+            float: left;
+            width: 428px;
+            margin-right: 25px;
+        }
+        h2 {
+            font-size: 40px;
+            line-height: 40px;
+            font-weight: 700;
+            color: #773f46;
+            margin-bottom: 30px;
+        }
+        #h-edu { padding-left: 15px; }
+        #h-skills { padding-left: 21px; }
+        #h-interests { padding-left: 23px; }
+        .box {
+            width: 428px;
+            height: 747px;
+            border-radius: 22px;
+            background-color: #c18d91;
+            font-size: 20px;
+        }
+        h3 {
+            font-size: 21px;
+            line-height: 44px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        #edu {
+            padding-top: 66px;
+            padding-left: 50px;
+            line-height: 44px;
+        }
+        hr {
+            width: 303px;
+            height: 2px;
+            border: none;
+            background-color: #773f46;
+            margin: 20px 0px 21px 0px;
+        }
+        #skills {
+            padding-top: 54px;
+        }
+        #skills h3 {
+            padding-left: 23px;
+        }
+        #skills h3.second {
+            margin-top: 39px;
+        }
+        #skills ul {
+            padding-left: 58px;
+            line-height: 42px;
+        }
+        #interests ul {
+            padding-top: 65px;
+            padding-left: 58px;
+            line-height: 44px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav id="navbar">
+        <a href="index.html"><img id="avatar" src="images/about-me-pic.png" alt="Anjni"></a>
+        <div id="links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contacts</a>
+        </div>
+    </nav>
+
+    <div id="page">
+
+        <div id="wrap">
+            <div class="col">
+                <h2 id="h-edu">EDUCATION</h2>
+                <div class="box" id="edu">
+                    <h3>01 — Undergraduate Education</h3>
+                    Communication Design<br>
+                    Minor in Applied Behavioural Design<br>
+                    ISDI School of Design &amp; Innovation, Mumbai
+                    <hr>
+                    <h3>02 — Class XII (CBSE)</h3>
+                    Divine Child School
+                    <hr>
+                    <h3>03 — Class X (CBSE)</h3>
+                    Divine Child School
+                </div>
+            </div>
+
+            <div class="col">
+                <h2 id="h-skills">SKILLS</h2>
+                <div class="box" id="skills">
+                    <h3>Design Skills</h3>
+                    <ul>
+                        <li>Visual Communication</li>
+                        <li>Layout &amp; Typography</li>
+                        <li>UI/UX Design</li>
+                        <li>Packaging Design</li>
+                        <li>Information Design</li>
+                    </ul>
+                    <h3 class="second">Software &amp; Technical Skills</h3>
+                    <ul>
+                        <li>Adobe Illustrator</li>
+                        <li>Adobe Photoshop</li>
+                        <li>Adobe InDesign</li>
+                        <li>Figma</li>
+                        <li>Webflow</li>
+                        <li>Visual Studio Code (VS Code)</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col">
+                <h2 id="h-interests">INTERESTS</h2>
+                <div class="box" id="interests">
+                    <ul>
+                        <li>Exploring New Places</li>
+                        <li>Travel Itinerary Planning</li>
+                        <li>Painting</li>
+                        <li>Photography</li>
+                        <li>Reading</li>
+                        <li>Event Planning &amp; Management</li>
+                        <li>Jewellery Making</li>
+                        <li>Candle Making</li>
+                        <li>Handmade Crafts &amp; DIY</li>
+                        <li>Cats &amp; Animals</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

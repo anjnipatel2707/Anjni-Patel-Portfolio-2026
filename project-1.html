@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Anjni, portfolio, designer, candles, jewellery, photography, Mumbai">
+    <meta name="description" content="Anjni - a designer in the making. Communication design portfolio, Mumbai.">
+    <title>Letterform Development | Anjni</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 112px;
+        }
+        body {
+            background-color: #f8edeb;
+            color: #332629;
+            font-family: 'IBM Plex Sans', sans-serif;
+            padding-top: 112px;
+        }
+        img {
+            display: block;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* NAVIGATION BAR - always visible */
+        #navbar {
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height: 112px;
+            background-color: #773f46;
+            z-index: 100;
+        }
+        #avatar {
+            float: left;
+            width: 80px;
+            height: 80px;
+            margin-left: 64px;
+            margin-top: 16px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+        }
+        #links {
+            float: right;
+            margin-right: 98px;
+        }
+        #links a {
+            float: left;
+            margin-left: 67px;
+            margin-top: 10px;
+            line-height: 112px;
+            color: white;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 27px;
+            text-transform: uppercase;
+        }
+        #links a:hover {
+            opacity: 0.7;
+        }
+
+        /* PAGE CONTENT (centred) */
+        #page {
+            width: 1440px;
+            margin: 0px auto;
+        }
+
+        /* BIG TITLE */
+        h1 {
+            font-size: 97px;
+            line-height: 100px;
+            font-weight: 700;
+            color: #773f46;
+            white-space: nowrap;
+            padding-left: 55px;
+            margin-top: 52px;
+        }
+        #line {
+            width: 1315px;
+            height: 3px;
+            background-color: #773f46;
+            margin-left: 60px;
+            margin-top: 0px;
+        }
+        .row {
+            overflow: hidden;
+        }
+
+        #line { display: none; }
+        #left {
+            float: left;
+            width: 960px;
+            margin-left: 55px;
+            margin-top: 39px;
+        }
+        .c1 { float: left; width: 320px; margin-right: 54px; }
+        .c2 { float: left; width: 253px; margin-right: 33px; }
+        .c3 { float: left; width: 232px; }
+        #gap1 { margin-top: 62px; }
+        #gap2 { margin-top: 23px; }
+        #gap3 { margin-top: 32px; }
+        #right {
+            float: left;
+            margin-left: 2px;
+            margin-top: 39px;
+        }
+        #left p {
+            clear: both;
+            width: 900px;
+            padding-top: 29px;
+            padding-bottom: 80px;
+            font-size: 20px;
+            line-height: 44px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav id="navbar">
+        <a href="index.html"><img id="avatar" src="images/about-me-pic.png" alt="Anjni"></a>
+        <div id="links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contacts</a>
+        </div>
+    </nav>
+
+    <div id="page">
+
+        <h1>LETTERFORM DEVELOPMENT</h1>
+
+        <div id="left">
+            <div class="c1">
+                <img src="images/project-1-1.png" alt="Letter sketches 1">
+                <img id="gap1" src="images/project-1-2.png" alt="Letter sketches 2">
+            </div>
+            <div class="c2">
+                <img src="images/project-1-4.png" alt="Uppercase study">
+                <img id="gap2" src="images/project-1-3.png" alt="Lowercase study">
+            </div>
+            <div class="c3">
+                <img src="images/project-1-6.png" alt="Uppercase refinement">
+                <img id="gap3" src="images/project-1-5.png" alt="Lowercase refinement">
+            </div>
+            <p>
+                A typeface development project focused on creating an original set of letterforms through experimentation and exploration. Using reed pen techniques and Gateway lettering as a reference, I explored different letter structures, developed variations, and refined them into a complete A–Z alphabet before digitising the final typeface.
+            </p>
+        </div>
+        <img id="right" src="images/project-1-7.png" alt="Final typeface">
+    </div>
+
+</body>
+</html>
